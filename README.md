@@ -13,4 +13,7 @@ HealthTrack is a responsive personal fitness and wellness tracking web applicati
 
 ## Live Links
 - **GitHub Repository:** Paste your repository URL here
-- **Live Deployment (Vercel):** Paste your Vercel URL here after Step 3
+## Repository Link
+- **GitHub Repository:** https://github.com/SHAABEX/healthtrack-csci426
+
+
